@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03 19:37 UTC",
+  "last_updated": "2026-12-06 00:08 UTC",
   "repos": {
     "zhoufuweigg/guoapp": {
       "metadata": {
@@ -41,8 +41,8 @@
         "name": "rea",
         "repo_id": 1209966933,
         "owner": "morluto",
-        "description": "Reverse engineer anything with agents, from app behavior down to native binaries.",
-        "stars": 488367,
+        "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+        "stars": 490491,
         "language": "TypeScript",
         "url": "https://github.com/morluto/rea",
         "homepage": "https://rea.tools",
@@ -69,8 +69,8 @@
           "typescript"
         ],
         "created_at": "2026-04-14T00:51:32Z",
-        "pushed_at": "2026-12-03T19:27:26Z",
-        "updated_at": "2026-12-03T19:30:14Z",
+        "pushed_at": "2026-12-06T00:02:42Z",
+        "updated_at": "2026-12-06T00:02:05Z",
         "starred_at": "2026-10-14T12:21:44Z"
       },
       "summary": {
@@ -131,7 +131,7 @@
         "repo_id": 1136941149,
         "owner": "guohuiyuan",
         "description": "一个基于 Go 语言的全网音乐搜索与下载工具。支持 CLI 命令行与 Web 服务双模式，内置网易云、QQ、酷狗、Bilibili、汽水音乐等 10+ 个主流平台，支持多源并发搜索与无损音质解析。music-dl交流群：1125708443",
-        "stars": 7038,
+        "stars": 7122,
         "language": "Go",
         "url": "https://github.com/guohuiyuan/go-music-dl",
         "homepage": "https://music.zkkp.nyc.mn",
@@ -158,8 +158,8 @@
           "web"
         ],
         "created_at": "2026-01-18T16:29:10Z",
-        "pushed_at": "2026-12-02T04:39:08Z",
-        "updated_at": "2026-12-03T19:09:54Z",
+        "pushed_at": "2026-12-05T15:59:03Z",
+        "updated_at": "2026-12-05T22:19:44Z",
         "starred_at": "2026-09-27T02:03:24Z"
       },
       "summary": {
@@ -186,14 +186,14 @@
         "repo_id": 1193580839,
         "owner": "fe-spark",
         "description": "一款高性能、现代化支持的全栈多源影视采集聚合系统，用于搭建自己的私人影视库，支持Tvbox与Ecohub原生应用",
-        "stars": 269,
+        "stars": 271,
         "language": "Go",
         "url": "https://github.com/fe-spark/EcoHub",
         "homepage": "https://eco.fe-spark.cn",
         "topics": [],
         "created_at": "2026-03-27T11:27:42Z",
-        "pushed_at": "2026-12-03T14:56:27Z",
-        "updated_at": "2026-12-03T11:32:30Z",
+        "pushed_at": "2026-12-04T15:07:27Z",
+        "updated_at": "2026-12-05T02:44:02Z",
         "starred_at": "2026-09-24T02:24:49Z"
       },
       "summary": {
@@ -220,14 +220,14 @@
         "repo_id": 1126805411,
         "owner": "NORMAL-EX",
         "description": "一款免费开源的 Windows 系统重装工具",
-        "stars": 2846,
+        "stars": 2878,
         "language": "Rust",
         "url": "https://github.com/NORMAL-EX/LetRecovery",
         "homepage": "letrecovery.net",
         "topics": [],
         "created_at": "2026-01-02T15:58:14Z",
         "pushed_at": "2026-11-14T09:33:52Z",
-        "updated_at": "2026-12-03T13:25:17Z",
+        "updated_at": "2026-12-05T17:23:42Z",
         "starred_at": "2026-09-09T15:53:45Z"
       },
       "summary": {
@@ -254,7 +254,7 @@
         "repo_id": 292065578,
         "owner": "qarmin",
         "description": "Multi functional app to find duplicates, empty folders, similar images etc.",
-        "stars": 35763,
+        "stars": 35821,
         "language": "Fluent",
         "url": "https://github.com/qarmin/czkawka",
         "homepage": "",
@@ -271,7 +271,7 @@
         ],
         "created_at": "2020-09-01T17:37:29Z",
         "pushed_at": "2026-11-26T06:51:12Z",
-        "updated_at": "2026-12-03T18:24:27Z",
+        "updated_at": "2026-12-05T23:41:56Z",
         "starred_at": "2026-09-07T14:45:00Z"
       },
       "summary": {
@@ -298,7 +298,7 @@
         "repo_id": 721767116,
         "owner": "clash-verge-rev",
         "description": "A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience",
-        "stars": 162298,
+        "stars": 162679,
         "language": "TypeScript",
         "url": "https://github.com/clash-verge-rev/clash-verge-rev",
         "homepage": "https://www.clashverge.dev",
@@ -313,8 +313,8 @@
           "windows"
         ],
         "created_at": "2023-11-21T18:24:03Z",
-        "pushed_at": "2026-12-03T17:49:23Z",
-        "updated_at": "2026-12-03T19:02:22Z",
+        "pushed_at": "2026-12-05T14:33:59Z",
+        "updated_at": "2026-12-06T00:00:34Z",
         "starred_at": "2026-09-07T12:38:46Z"
       },
       "summary": {
@@ -380,14 +380,14 @@
         "repo_id": 1335751078,
         "owner": "liandu2024",
         "description": "Open-Box 一体化透明代理：OpenWrt / Debian / Ubuntu / Docker；自有程序闭源，第三方组件遵守原许可。",
-        "stars": 2989,
+        "stars": 3002,
         "language": "Shell",
         "url": "https://github.com/liandu2024/Open-Box",
         "homepage": "",
         "topics": [],
         "created_at": "2026-08-16T08:36:42Z",
-        "pushed_at": "2026-12-03T18:01:13Z",
-        "updated_at": "2026-12-03T18:06:10Z",
+        "pushed_at": "2026-12-05T10:26:47Z",
+        "updated_at": "2026-12-05T19:38:21Z",
         "starred_at": "2026-09-10T12:45:24Z"
       },
       "summary": {
@@ -470,14 +470,14 @@
         "repo_id": 1255120938,
         "owner": "WalnutBai",
         "description": "基于lx-netease-music-mobile改版，满足个人需求，仅个人自用！！！",
-        "stars": 698,
+        "stars": 707,
         "language": "TypeScript",
         "url": "https://github.com/WalnutBai/lx-lxwalnut-music-mobile",
         "homepage": "",
         "topics": [],
         "created_at": "2026-05-31T12:37:44Z",
         "pushed_at": "2026-12-02T14:54:15Z",
-        "updated_at": "2026-12-03T19:26:39Z",
+        "updated_at": "2026-12-05T17:07:09Z",
         "starred_at": "2026-08-24T10:54:53Z"
       },
       "summary": {
@@ -504,7 +504,7 @@
         "repo_id": 1111357457,
         "owner": "binaricat",
         "description": "SSH workspace, SFTP, and terminals in one",
-        "stars": 7831,
+        "stars": 7877,
         "language": "TypeScript",
         "url": "https://github.com/binaricat/Netcatty",
         "homepage": "https://netcatty.app",
@@ -521,8 +521,8 @@
           "xterm"
         ],
         "created_at": "2025-12-06T19:22:10Z",
-        "pushed_at": "2026-12-03T16:38:30Z",
-        "updated_at": "2026-12-03T17:37:06Z",
+        "pushed_at": "2026-12-05T10:32:17Z",
+        "updated_at": "2026-12-06T00:00:38Z",
         "starred_at": "2026-10-18T06:11:57Z"
       },
       "summary": {
@@ -555,7 +555,7 @@
         "homepage": "",
         "topics": [],
         "created_at": "2026-05-14T14:37:59Z",
-        "pushed_at": "2026-12-03T11:13:46Z",
+        "pushed_at": "2026-12-03T21:30:57Z",
         "updated_at": "2026-11-28T14:07:42Z",
         "starred_at": "2026-08-24T10:12:20Z"
       },
@@ -583,7 +583,7 @@
         "repo_id": 998368450,
         "owner": "cdyUuu",
         "description": "星海音乐源 | LX Music 自定义音源插件，聚合 GDAPI/ChKSz API，支持酷我加密音频解密（需自行配置）",
-        "stars": 325,
+        "stars": 330,
         "language": "JavaScript",
         "url": "https://github.com/cdyUuu/lx-music-xinghai-source",
         "homepage": "https://github.com/cdyUuu/kuwo-music-relay",
@@ -601,7 +601,7 @@
         ],
         "created_at": "2025-06-08T13:16:20Z",
         "pushed_at": "2026-11-26T12:13:29Z",
-        "updated_at": "2026-12-03T14:15:36Z",
+        "updated_at": "2026-12-05T15:57:13Z",
         "starred_at": "2026-08-24T09:57:07Z"
       },
       "summary": {
@@ -628,7 +628,7 @@
         "repo_id": 136023747,
         "owner": "Stremio",
         "description": "Stremio - Freedom to Stream",
-        "stars": 15710,
+        "stars": 15739,
         "language": "TypeScript",
         "url": "https://github.com/Stremio/stremio-web",
         "homepage": "https://web.stremio.com",
@@ -637,8 +637,8 @@
           "stremio"
         ],
         "created_at": "2018-06-04T12:45:05Z",
-        "pushed_at": "2026-12-03T17:03:18Z",
-        "updated_at": "2026-12-03T16:39:14Z",
+        "pushed_at": "2026-12-05T09:02:38Z",
+        "updated_at": "2026-12-05T22:50:03Z",
         "starred_at": "2026-09-05T12:36:58Z"
       },
       "summary": {
@@ -664,8 +664,8 @@
         "name": "ai-coding-welfare",
         "repo_id": 1341603085,
         "owner": "panxunying",
-        "description": "AI Coding 福利站导航：免费白嫖 Claude Code / Codex 的中转站与公益站合集，含额度、模型、价格自动更新与一键配置脚本",
-        "stars": 1460,
+        "description": "AI Coding 福利站导航：免费白嫖 Claude Code / Codex 的 API 中转站与公益站合集，注册送免费额度、邀请码、每日签到，模型价格每 6 小时自动更新，附一键配置脚本 | Free Claude Code & Codex API credits directory",
+        "stars": 1473,
         "language": "JavaScript",
         "url": "https://github.com/panxunying/ai-coding-welfare",
         "homepage": "https://panxunying.github.io/ai-coding-welfare/",
@@ -673,17 +673,27 @@
           "ai-coding",
           "anthropic",
           "api-proxy",
+          "api-relay",
+          "claude-api",
           "claude-code",
           "codex",
+          "codex-cli",
+          "coding-agent",
+          "deepseek",
           "free-api",
-          "free-quota",
-          "llm",
+          "free-credits",
+          "free-llm-api",
+          "free-tier",
+          "gpt-6",
+          "llm-api",
           "new-api",
-          "openai"
+          "openai",
+          "openai-api",
+          "vibe-coding"
         ],
         "created_at": "2026-08-21T08:59:30Z",
-        "pushed_at": "2026-12-03T09:38:51Z",
-        "updated_at": "2026-12-03T13:19:40Z",
+        "pushed_at": "2026-12-05T20:31:58Z",
+        "updated_at": "2026-12-05T17:20:32Z",
         "starred_at": "2026-08-30T16:05:18Z"
       },
       "summary": {
@@ -710,7 +720,7 @@
         "repo_id": 523325759,
         "owner": "hmjz100",
         "description": "一个基于 JavaScript 的网盘文件下载地址获取工具。基于【网盘直链下载助手】修改 ，支持 百度网盘 / 阿里云盘 / 中国移动云盘 / 天翼云盘 / 迅雷云盘 / 夸克网盘 / UC网盘 / 123云盘 八大网盘",
-        "stars": 42315,
+        "stars": 42515,
         "language": "JavaScript",
         "url": "https://github.com/hmjz100/LinkSwift",
         "homepage": "https://github.com/hmjz100/LinkSwift/raw/main/%EF%BC%88%E6%94%B9%EF%BC%89%E7%BD%91%E7%9B%98%E7%9B%B4%E9%93%BE%E4%B8%8B%E8%BD%BD%E5%8A%A9%E6%89%8B.user.js",
@@ -738,7 +748,7 @@
         ],
         "created_at": "2022-08-10T11:59:44Z",
         "pushed_at": "2026-11-28T12:48:27Z",
-        "updated_at": "2026-12-03T18:47:40Z",
+        "updated_at": "2026-12-06T00:00:33Z",
         "starred_at": "2026-08-20T11:04:39Z"
       },
       "summary": {
@@ -765,14 +775,14 @@
         "repo_id": 1287740001,
         "owner": "zerx-lab",
         "description": "Rust 驱动的多协议下载管理器，支持 HTTP/FTP/BitTorrent 磁力链接及 HLS/DASH 流媒体，智能多线程加速与浏览器无缝集成。精美界面，极致性能，永久免费，零广告。",
-        "stars": 6253,
+        "stars": 6338,
         "language": "Rust",
         "url": "https://github.com/zerx-lab/FluxDown",
         "homepage": "https://fluxdown.com",
         "topics": [],
         "created_at": "2026-07-03T01:00:17Z",
-        "pushed_at": "2026-12-03T15:50:56Z",
-        "updated_at": "2026-12-03T19:18:42Z",
+        "pushed_at": "2026-12-05T22:21:19Z",
+        "updated_at": "2026-12-05T23:33:32Z",
         "starred_at": "2026-08-14T13:52:51Z"
       },
       "summary": {
@@ -807,7 +817,7 @@
         "homepage": "",
         "topics": [],
         "created_at": "2022-04-14T14:03:49Z",
-        "pushed_at": "2026-12-03T12:48:15Z",
+        "pushed_at": "2026-12-05T03:46:26Z",
         "updated_at": "2026-11-29T04:05:37Z",
         "starred_at": "2026-08-12T05:56:14Z"
       },
@@ -835,14 +845,14 @@
         "repo_id": 1222495223,
         "owner": "erma0",
         "description": "发票酱 - 发票批量打印工具，提高报销效率，轻量桌面应用+WEB模式，支持 PDF、OFD、XML、图片等多格式，一键识别发票数据，快速排版、打印、重命名或导出。不止于发票，亦可用于其他文件排版打印。",
-        "stars": 209,
+        "stars": 210,
         "language": "JavaScript",
         "url": "https://github.com/erma0/fapiao-print",
         "homepage": "https://fapiao.erma0.cn",
         "topics": [],
         "created_at": "2026-04-27T12:24:09Z",
-        "pushed_at": "2026-12-03T01:23:57Z",
-        "updated_at": "2026-12-02T11:53:17Z",
+        "pushed_at": "2026-12-04T03:32:43Z",
+        "updated_at": "2026-12-04T16:50:28Z",
         "starred_at": "2026-08-14T11:26:08Z"
       },
       "summary": {
@@ -869,7 +879,7 @@
         "repo_id": 1281033762,
         "owner": "tianma-if",
         "description": "AI-native note-taking app & Evernote/Obsidian alternative. Instant all-platform sync, rich notes (tables, mind maps, diagrams, posters), web clipper & MCP. 100% free on Cloudflare or Docker.",
-        "stars": 3930,
+        "stars": 4030,
         "language": "TypeScript",
         "url": "https://github.com/tianma-if/edgeever",
         "homepage": "https://edgeever.org",
@@ -886,18 +896,18 @@
           "mcp",
           "mindmap",
           "note-taking",
+          "notion-alternative",
           "obsidian",
           "obsidian-alternative",
           "offline-first",
           "pkm",
           "second-brain",
           "self-hosted",
-          "sqlite",
           "web-clipper"
         ],
         "created_at": "2026-06-26T06:59:58Z",
-        "pushed_at": "2026-12-03T17:15:04Z",
-        "updated_at": "2026-12-03T18:46:07Z",
+        "pushed_at": "2026-12-05T17:30:43Z",
+        "updated_at": "2026-12-06T00:02:25Z",
         "starred_at": "2026-09-13T01:46:36Z"
       },
       "summary": {
@@ -926,7 +936,7 @@
         "repo_id": 1267961072,
         "owner": "hefy2027",
         "description": "An all-in-one multi-account dashboard for Cloudflare. Manage Workers, DNS, KV/D1/R2 storage, AI inference & browser rendering visually, with an OpenAI-compatible API for external integration.",
-        "stars": 224,
+        "stars": 227,
         "language": "TypeScript",
         "url": "https://github.com/hefy2027/cf-manager",
         "homepage": "https://cf-manager.surge.sh/",
@@ -941,7 +951,7 @@
         ],
         "created_at": "2026-06-13T02:37:19Z",
         "pushed_at": "2026-10-27T09:09:22Z",
-        "updated_at": "2026-11-29T15:42:32Z",
+        "updated_at": "2026-12-05T02:06:30Z",
         "starred_at": "2026-07-28T08:56:11Z"
       },
       "summary": {
@@ -977,7 +987,7 @@
         "topics": [],
         "created_at": "2026-07-14T02:10:31Z",
         "pushed_at": "2026-11-25T16:22:14Z",
-        "updated_at": "2026-12-03T12:46:51Z",
+        "updated_at": "2026-12-05T07:32:46Z",
         "starred_at": "2026-08-18T04:20:41Z"
       },
       "summary": {
@@ -1004,7 +1014,7 @@
         "repo_id": 1157865223,
         "owner": "DJChanahCJD",
         "description": "基于 React + Capacitor 的免费音乐 App，支持多音源搜索、网易云登录、主流平台歌单导入，以及 B 站音源搜索播放，安装包仅 2.5 MB。基于 GD Studio's Online Music Platform API。",
-        "stars": 516,
+        "stars": 519,
         "language": "TypeScript",
         "url": "https://github.com/DJChanahCJD/otter-music",
         "homepage": "https://otter-music.pages.dev/",
@@ -1020,7 +1030,7 @@
         ],
         "created_at": "2026-02-14T12:26:20Z",
         "pushed_at": "2026-10-31T05:18:35Z",
-        "updated_at": "2026-12-03T15:18:03Z",
+        "updated_at": "2026-12-05T16:45:22Z",
         "starred_at": "2026-08-05T02:48:19Z"
       },
       "summary": {
@@ -1047,7 +1057,7 @@
         "repo_id": 1268982342,
         "owner": "mylazily",
         "description": "资源站,影视资源站与采集站聚集和收集平台。实时监控全网主流影视类、视频类采集联盟的播放源、视频源接口可用性支持libretv，moontvplus，maccms等",
-        "stars": 217,
+        "stars": 218,
         "language": "Python",
         "url": "https://github.com/mylazily/ziyuanzhan",
         "homepage": "https://www.ziyuanzu.com/",
@@ -1071,8 +1081,8 @@
           "ziyuanzhan"
         ],
         "created_at": "2026-06-14T06:53:59Z",
-        "pushed_at": "2026-12-03T06:55:59Z",
-        "updated_at": "2026-12-03T12:34:43Z",
+        "pushed_at": "2026-12-05T20:17:47Z",
+        "updated_at": "2026-12-05T04:29:34Z",
         "starred_at": "2026-07-08T01:06:02Z"
       },
       "summary": {
@@ -1099,7 +1109,7 @@
         "repo_id": 1260652867,
         "owner": "laoma528",
         "description": "免费无广告的追剧资源指南，人工精选资源、每天检测资源有效性。收录在线影视、影视APP、网盘搜索、磁力BT、字幕、TVBox / 影视仓空壳软件/配置地址、IPTV直播源、会员拼团、影视相关开源项目。开源，社区共同维护。",
-        "stars": 17334,
+        "stars": 17555,
         "language": "JavaScript",
         "url": "https://github.com/laoma528/awesome-zhuiju-free",
         "homepage": "https://zhuiju.me",
@@ -1122,8 +1132,8 @@
           "tvbox-config"
         ],
         "created_at": "2026-06-05T18:14:45Z",
-        "pushed_at": "2026-12-03T01:26:53Z",
-        "updated_at": "2026-12-03T17:33:14Z",
+        "pushed_at": "2026-12-05T01:12:53Z",
+        "updated_at": "2026-12-05T23:22:10Z",
         "starred_at": "2026-07-12T08:21:50Z"
       },
       "summary": {
@@ -1184,14 +1194,14 @@
         "repo_id": 996756466,
         "owner": "hafrey1",
         "description": "MoonTV/LunaTV源配置，每日自动检测API状态，可在CF部署CORSAPI中转被墙API，本人提供的CORSAPI仅为测试使用，请勿滥用！",
-        "stars": 4658,
+        "stars": 4671,
         "language": "JavaScript",
         "url": "https://github.com/hafrey1/LunaTV-config",
         "homepage": "https://pz.v88.qzz.io",
         "topics": [],
         "created_at": "2025-06-05T12:19:17Z",
-        "pushed_at": "2026-12-03T17:14:33Z",
-        "updated_at": "2026-12-03T14:44:50Z",
+        "pushed_at": "2026-12-05T17:09:16Z",
+        "updated_at": "2026-12-05T23:57:35Z",
         "starred_at": "2026-07-08T00:56:29Z"
       },
       "summary": {
@@ -1224,8 +1234,8 @@
         "homepage": "https://demo.sublinkpro.dpdns.org",
         "topics": [],
         "created_at": "2025-10-28T02:47:04Z",
-        "pushed_at": "2026-12-02T12:04:48Z",
-        "updated_at": "2026-12-03T05:55:21Z",
+        "pushed_at": "2026-12-04T18:46:48Z",
+        "updated_at": "2026-12-05T15:28:10Z",
         "starred_at": "2026-07-06T03:46:15Z"
       },
       "summary": {
@@ -1252,14 +1262,14 @@
         "repo_id": 947023997,
         "owner": "xykt",
         "description": "网络质量检测脚本 - Network Quality Check Script",
-        "stars": 6190,
+        "stars": 6197,
         "language": "Shell",
         "url": "https://github.com/xykt/NetQuality",
         "homepage": "",
         "topics": [],
         "created_at": "2025-03-12T03:16:44Z",
         "pushed_at": "2026-11-19T14:50:22Z",
-        "updated_at": "2026-12-03T16:49:42Z",
+        "updated_at": "2026-12-05T16:37:25Z",
         "starred_at": "2026-07-08T16:34:39Z"
       },
       "summary": {
@@ -1288,7 +1298,7 @@
         "repo_id": 558275471,
         "owner": "chenxuuu",
         "description": "低成本硬件短信转发器，支持eSIM管理，ML307+ESP32C3。 low cost sms forwarding hardware",
-        "stars": 1634,
+        "stars": 1639,
         "language": "HTML",
         "url": "https://github.com/chenxuuu/sms_forwarding",
         "homepage": "http://sms.j2.cx/",
@@ -1306,7 +1316,7 @@
         ],
         "created_at": "2022-10-27T08:19:45Z",
         "pushed_at": "2026-12-03T08:54:05Z",
-        "updated_at": "2026-12-03T16:50:52Z",
+        "updated_at": "2026-12-04T11:10:21Z",
         "starred_at": "2026-06-22T11:00:59Z"
       },
       "summary": {
@@ -1377,7 +1387,7 @@
         "homepage": "https://stars.iblogc.com",
         "topics": [],
         "created_at": "2026-02-24T19:41:47Z",
-        "pushed_at": "2026-12-02T15:08:00Z",
+        "pushed_at": "2026-12-05T00:59:56Z",
         "updated_at": "2026-12-01T11:34:42Z",
         "starred_at": "2026-06-23T03:13:11Z"
       },
@@ -1405,14 +1415,14 @@
         "repo_id": 1249360152,
         "owner": "MoonTechLab",
         "description": "以 MoonTV v100 版本 / Helios 为后端的 Android TV 客户端，针对遥控器设备优化",
-        "stars": 1187,
+        "stars": 1192,
         "language": "N/A",
         "url": "https://github.com/MoonTechLab/Selene-TV",
         "homepage": "",
         "topics": [],
         "created_at": "2026-05-25T16:06:49Z",
         "pushed_at": "2026-06-22T07:50:38Z",
-        "updated_at": "2026-12-03T06:58:36Z",
+        "updated_at": "2026-12-05T20:00:22Z",
         "starred_at": "2026-06-17T12:48:29Z"
       },
       "summary": {
@@ -1441,7 +1451,7 @@
         "repo_id": 1234495091,
         "owner": "nianzhibai",
         "description": "nine one",
-        "stars": 1634,
+        "stars": 1637,
         "language": "Go",
         "url": "https://github.com/nianzhibai/91",
         "homepage": "",
@@ -1461,8 +1471,8 @@
           "wopan"
         ],
         "created_at": "2026-05-10T08:58:49Z",
-        "pushed_at": "2026-12-03T15:52:31Z",
-        "updated_at": "2026-12-03T13:48:35Z",
+        "pushed_at": "2026-12-04T10:32:21Z",
+        "updated_at": "2026-12-05T20:25:07Z",
         "starred_at": "2026-06-12T11:44:52Z"
       },
       "summary": {
@@ -1491,7 +1501,7 @@
         "repo_id": 1095825426,
         "owner": "igareck",
         "description": "🗽Бесплатные и проверенные VPN/Tor конфигурации, работающие в РФ ⚪ Белые списки / обход белых списков ⚪ Free and checked VPN/Tor configurations that work in Russia ⚪ Whitelists bypass",
-        "stars": 9938,
+        "stars": 9965,
         "language": "N/A",
         "url": "https://github.com/igareck/vpn-configs-for-russia",
         "homepage": "https://t.me/igareq",
@@ -1518,8 +1528,8 @@
           "xray"
         ],
         "created_at": "2025-11-13T15:10:23Z",
-        "pushed_at": "2026-12-03T19:25:40Z",
-        "updated_at": "2026-12-03T19:21:30Z",
+        "pushed_at": "2026-12-05T23:56:11Z",
+        "updated_at": "2026-12-05T20:48:44Z",
         "starred_at": "2026-05-20T17:18:31Z"
       },
       "summary": {
@@ -1614,7 +1624,7 @@
         "repo_id": 1160232942,
         "owner": "truelockmc",
         "description": "A cross-platform Electron Desktop App to stream and download any Movie, TV Series or Anime in the World. Zero Ads and Tracking",
-        "stars": 7436,
+        "stars": 7479,
         "language": "JavaScript",
         "url": "https://github.com/truelockmc/streambert",
         "homepage": "",
@@ -1637,7 +1647,7 @@
         ],
         "created_at": "2026-02-17T17:40:47Z",
         "pushed_at": "2026-11-25T17:41:32Z",
-        "updated_at": "2026-12-03T18:43:43Z",
+        "updated_at": "2026-12-05T21:45:01Z",
         "starred_at": "2026-05-19T11:53:39Z"
       },
       "summary": {
@@ -1670,7 +1680,7 @@
         "homepage": "",
         "topics": [],
         "created_at": "2026-04-08T08:40:47Z",
-        "pushed_at": "2026-11-25T19:28:10Z",
+        "pushed_at": "2026-12-04T18:45:01Z",
         "updated_at": "2026-11-30T08:26:37Z",
         "starred_at": "2026-05-06T08:48:37Z"
       },
@@ -1698,14 +1708,14 @@
         "repo_id": 1148777144,
         "owner": "katelya77",
         "description": "基于 Cloudflare 的 Serverless 聚合云盘。以 Telegram 为核心（支持 Webhook 直传与 2GB 扩展），并全面兼容 R2、S3、Discord 及 HuggingFace 等多存储后端。零成本构建你的全能私有数据金库。",
-        "stars": 809,
+        "stars": 811,
         "language": "JavaScript",
         "url": "https://github.com/katelya77/K-Vault",
         "homepage": "",
         "topics": [],
         "created_at": "2026-02-03T10:59:11Z",
         "pushed_at": "2026-11-08T16:28:44Z",
-        "updated_at": "2026-12-03T12:00:06Z",
+        "updated_at": "2026-12-05T14:25:11Z",
         "starred_at": "2026-03-12T13:55:01Z"
       },
       "summary": {
@@ -1734,14 +1744,14 @@
         "repo_id": 1130514534,
         "owner": "XCQ0607",
         "description": "LX Music 数据同步服务端，同时支持了部分lx-music-desktop的网页端实现。",
-        "stars": 1100,
+        "stars": 1104,
         "language": "JavaScript",
         "url": "https://github.com/XCQ0607/lxserver",
         "homepage": "https://xcq0607.github.io/lxserver/",
         "topics": [],
         "created_at": "2026-01-08T16:04:40Z",
         "pushed_at": "2026-12-02T03:25:22Z",
-        "updated_at": "2026-12-03T15:21:46Z",
+        "updated_at": "2026-12-05T22:06:14Z",
         "starred_at": "2026-05-06T14:15:32Z"
       },
       "summary": {
@@ -1802,7 +1812,7 @@
         "repo_id": 1165277268,
         "owner": "Panniantong",
         "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
-        "stars": 116928,
+        "stars": 117403,
         "language": "Python",
         "url": "https://github.com/Panniantong/Agent-Reach",
         "homepage": "",
@@ -1826,8 +1836,8 @@
           "youtube-transcript"
         ],
         "created_at": "2026-02-24T02:10:24Z",
-        "pushed_at": "2026-11-24T12:25:18Z",
-        "updated_at": "2026-12-03T19:28:14Z",
+        "pushed_at": "2026-12-04T13:06:06Z",
+        "updated_at": "2026-12-06T00:01:56Z",
         "starred_at": "2026-02-28T17:12:02Z"
       },
       "summary": {
@@ -1856,7 +1866,7 @@
         "repo_id": 1105139124,
         "owner": "qaz741wsd856",
         "description": "A Bitwarden-compatible server for Cloudflare Workers",
-        "stars": 1340,
+        "stars": 1341,
         "language": "Rust",
         "url": "https://github.com/qaz741wsd856/warden-worker",
         "homepage": "http://warden.qqnt.de/",
@@ -1870,7 +1880,7 @@
         ],
         "created_at": "2025-11-27T07:34:15Z",
         "pushed_at": "2026-08-09T12:41:44Z",
-        "updated_at": "2026-12-03T07:56:59Z",
+        "updated_at": "2026-12-05T00:50:27Z",
         "starred_at": "2026-02-08T12:59:02Z"
       },
       "summary": {
@@ -1897,7 +1907,7 @@
         "repo_id": 1147229870,
         "owner": "shuaiplus",
         "description": "Bitwarden-compatible server running on Cloudflare Workers",
-        "stars": 4430,
+        "stars": 4440,
         "language": "TypeScript",
         "url": "https://github.com/shuaiplus/nodewarden",
         "homepage": "https://nodewarden.app",
@@ -1922,7 +1932,7 @@
         ],
         "created_at": "2026-02-01T12:22:11Z",
         "pushed_at": "2026-11-22T21:05:03Z",
-        "updated_at": "2026-12-03T19:27:54Z",
+        "updated_at": "2026-12-05T19:54:58Z",
         "starred_at": "2026-02-15T02:18:13Z"
       },
       "summary": {
@@ -1983,14 +1993,14 @@
         "repo_id": 1114421691,
         "owner": "lesnolie",
         "description": "🚗 智能挪车通知系统 - 基于 Cloudflare Workers，支持实时位置共享和多推送服务",
-        "stars": 1183,
+        "stars": 1184,
         "language": "JavaScript",
         "url": "https://github.com/lesnolie/movecar",
         "homepage": "",
         "topics": [],
         "created_at": "2025-12-11T10:52:47Z",
         "pushed_at": "2025-12-31T04:32:03Z",
-        "updated_at": "2026-12-03T07:15:53Z",
+        "updated_at": "2026-12-04T13:50:29Z",
         "starred_at": "2025-12-30T05:49:44Z"
       },
       "summary": {
@@ -2017,14 +2027,14 @@
         "repo_id": 164539637,
         "owner": "0x90d",
         "description": "Video Duplicate Finder - Crossplatform",
-        "stars": 3969,
+        "stars": 3980,
         "language": "C#",
         "url": "https://github.com/0x90d/videoduplicatefinder",
         "homepage": "",
         "topics": [],
         "created_at": "2019-01-08T02:27:21Z",
         "pushed_at": "2026-11-15T11:41:46Z",
-        "updated_at": "2026-12-03T17:59:03Z",
+        "updated_at": "2026-12-05T17:13:15Z",
         "starred_at": "2026-07-06T01:42:56Z"
       },
       "summary": {
@@ -2053,14 +2063,14 @@
         "repo_id": 1108469533,
         "owner": "mtvpls",
         "description": "MoonTVPlus 是基于 MoonTV v100 二次开发的增强版影视聚合播放器。它在原版基础上新增了外部播放器支持、视频超分、弹幕系统、评论抓取等实用功能，提供更强大的观影体验。",
-        "stars": 3847,
+        "stars": 3886,
         "language": "TypeScript",
         "url": "https://github.com/mtvpls/MoonTVPlus",
         "homepage": "",
         "topics": [],
         "created_at": "2025-12-02T13:45:58Z",
         "pushed_at": "2026-12-02T12:23:02Z",
-        "updated_at": "2026-12-03T19:12:30Z",
+        "updated_at": "2026-12-05T21:58:43Z",
         "starred_at": "2026-07-12T08:21:19Z"
       },
       "summary": {
@@ -2168,7 +2178,7 @@
         "homepage": "",
         "topics": [],
         "created_at": "2025-11-13T12:22:11Z",
-        "pushed_at": "2026-12-03T15:46:57Z",
+        "pushed_at": "2026-12-05T11:27:58Z",
         "updated_at": "2026-12-03T12:18:32Z",
         "starred_at": "2025-12-26T07:35:15Z"
       },
@@ -2198,14 +2208,14 @@
         "repo_id": 1115312924,
         "owner": "hezhizheng",
         "description": "极简且免费的微信消息推送服务 (基于golang)",
-        "stars": 1674,
+        "stars": 1676,
         "language": "Go",
         "url": "https://github.com/hezhizheng/go-wxpush",
         "homepage": "https://push.hzzio.top",
         "topics": [],
         "created_at": "2025-12-12T16:58:12Z",
         "pushed_at": "2026-10-04T17:06:53Z",
-        "updated_at": "2026-11-26T22:07:58Z",
+        "updated_at": "2026-12-05T12:44:16Z",
         "starred_at": "2025-12-20T18:36:21Z"
       },
       "summary": {
@@ -2266,7 +2276,7 @@
         "repo_id": 970417501,
         "owner": "yonggekkk",
         "description": "小白自建代理神器！ArgoSBX一键无交互小钢炮脚本💣：Sing-box、Xray、Argo三内核自动搭配；支持VPS、Docker、容器多环境部署；套CDN的5大方案+套WARP的15种组合；协议：Snell、Naiveproxy、AnyTLS、Any-reality、Vless-xhttp-reality-vision-enc、Vless-tcp-reality-vision-enc、Vless-xhttp-vision-enc、Vless-ws-vision-enc、Shadowsocks-2022、Hysteria2、Tuic、Socks5、Vmess-ws、Argo临时/固定隧道",
-        "stars": 6265,
+        "stars": 6271,
         "language": "Shell",
         "url": "https://github.com/yonggekkk/argosbx",
         "homepage": "https://yonggekkk.github.io/argosbx/",
@@ -2292,8 +2302,8 @@
           "xray"
         ],
         "created_at": "2025-04-22T01:46:41Z",
-        "pushed_at": "2026-12-02T00:33:29Z",
-        "updated_at": "2026-12-03T15:05:23Z",
+        "pushed_at": "2026-12-04T05:48:07Z",
+        "updated_at": "2026-12-05T13:32:58Z",
         "starred_at": "2025-11-09T13:55:17Z"
       },
       "summary": {
@@ -2354,14 +2364,14 @@
         "repo_id": 1051763468,
         "owner": "byJoey",
         "description": "",
-        "stars": 16796,
+        "stars": 16838,
         "language": "Python",
         "url": "https://github.com/byJoey/cfnew",
         "homepage": "",
         "topics": [],
         "created_at": "2025-09-06T17:10:05Z",
-        "pushed_at": "2026-11-26T12:24:45Z",
-        "updated_at": "2026-12-03T14:48:07Z",
+        "pushed_at": "2026-12-05T03:09:23Z",
+        "updated_at": "2026-12-05T19:10:56Z",
         "starred_at": "2025-10-30T15:10:27Z"
       },
       "summary": {
@@ -2394,7 +2404,7 @@
         "homepage": "",
         "topics": [],
         "created_at": "2025-12-05T15:57:32Z",
-        "pushed_at": "2026-10-05T18:26:27Z",
+        "pushed_at": "2026-12-04T19:01:09Z",
         "updated_at": "2026-09-30T09:11:10Z",
         "starred_at": "2026-01-01T13:51:14Z"
       },
@@ -2422,7 +2432,7 @@
         "repo_id": 946345763,
         "owner": "youhunwl",
         "description": " 收集全网 Android TV电视盒子应用，涵盖影视、直播、K歌、工具、游戏等类型，整理优质APK资源，支持便捷下载与自动更新。提供安全验证、分类索引与兼容性标注，助力用户打造家庭影音娱乐中心！              ✅ TVBox/影视仓等影音壳接口配置源。",
-        "stars": 30142,
+        "stars": 30322,
         "language": "JavaScript",
         "url": "https://github.com/youhunwl/TVAPP",
         "homepage": "https://app.iyouhun.com",
@@ -2435,8 +2445,8 @@
           "tv-box"
         ],
         "created_at": "2025-03-11T01:59:36Z",
-        "pushed_at": "2026-12-03T01:18:27Z",
-        "updated_at": "2026-12-03T19:19:15Z",
+        "pushed_at": "2026-12-04T00:33:43Z",
+        "updated_at": "2026-12-05T23:11:09Z",
         "starred_at": "2025-10-25T04:25:41Z"
       },
       "summary": {
@@ -2463,7 +2473,7 @@
         "repo_id": 56969116,
         "owner": "ngosang",
         "description": "Updated list of public BitTorrent trackers",
-        "stars": 55892,
+        "stars": 55915,
         "language": "N/A",
         "url": "https://github.com/ngosang/trackerslist",
         "homepage": "https://ngosang.github.io/trackerslist/",
@@ -2485,8 +2495,8 @@
           "ws"
         ],
         "created_at": "2016-04-24T11:57:57Z",
-        "pushed_at": "2026-12-02T23:09:26Z",
-        "updated_at": "2026-12-03T18:27:54Z",
+        "pushed_at": "2026-12-05T23:09:45Z",
+        "updated_at": "2026-12-05T22:45:42Z",
         "starred_at": "2025-11-16T12:38:07Z"
       },
       "summary": {
@@ -2513,7 +2523,7 @@
         "repo_id": 32131850,
         "owner": "avwo",
         "description": "HTTP, HTTP2, HTTPS, Websocket debugging proxy",
-        "stars": 15791,
+        "stars": 15792,
         "language": "JavaScript",
         "url": "https://github.com/avwo/whistle",
         "homepage": "https://wproxy.org/",
@@ -2530,7 +2540,7 @@
         ],
         "created_at": "2015-03-13T05:42:01Z",
         "pushed_at": "2026-12-01T10:12:36Z",
-        "updated_at": "2026-12-03T15:50:31Z",
+        "updated_at": "2026-12-05T12:16:06Z",
         "starred_at": "2025-10-25T09:24:10Z"
       },
       "summary": {
@@ -2557,7 +2567,7 @@
         "repo_id": 1016059919,
         "owner": "lanyeeee",
         "description": "哔哩哔哩 bilibili B站 视频 下载器，图形界面 + nfo刮削 + 广告标记 + 字幕下载 + 弹幕下载，轻松将视频加入emby等媒体库",
-        "stars": 2441,
+        "stars": 2449,
         "language": "Rust",
         "url": "https://github.com/lanyeeee/bilibili-video-downloader",
         "homepage": "",
@@ -2574,7 +2584,7 @@
         ],
         "created_at": "2025-07-08T12:34:21Z",
         "pushed_at": "2026-08-25T02:38:16Z",
-        "updated_at": "2026-12-03T14:51:00Z",
+        "updated_at": "2026-12-05T16:20:52Z",
         "starred_at": "2025-10-25T08:34:46Z"
       },
       "summary": {
@@ -2601,7 +2611,7 @@
         "repo_id": 163591278,
         "owner": "GitHubDaily",
         "description": "坚持分享 GitHub 上高质量、有趣实用的开源技术教程、开发者工具、编程网站、技术资讯。A list cool, interesting projects of GitHub.",
-        "stars": 48627,
+        "stars": 48634,
         "language": "N/A",
         "url": "https://github.com/GitHubDaily/GitHubDaily",
         "homepage": "https://githubdaily.com",
@@ -2625,7 +2635,7 @@
         ],
         "created_at": "2018-12-30T13:56:58Z",
         "pushed_at": "2025-12-31T18:59:20Z",
-        "updated_at": "2026-12-03T15:53:25Z",
+        "updated_at": "2026-12-05T18:07:28Z",
         "starred_at": "2025-10-10T07:35:35Z"
       },
       "summary": {
@@ -2652,7 +2662,7 @@
         "repo_id": 665848620,
         "owner": "proxifly",
         "description": "🚀 Free HTTP, SOCKS4, & SOCKS5 proxy list * Updated every 5 minutes * and rotating proxy API (100+ countries)",
-        "stars": 7149,
+        "stars": 7162,
         "language": "N/A",
         "url": "https://github.com/proxifly/free-proxy-list",
         "homepage": "https://proxifly.dev",
@@ -2679,8 +2689,8 @@
           "socks5-proxy"
         ],
         "created_at": "2023-07-13T06:26:22Z",
-        "pushed_at": "2026-12-02T18:31:54Z",
-        "updated_at": "2026-12-03T13:54:49Z",
+        "pushed_at": "2026-12-05T18:41:22Z",
+        "updated_at": "2026-12-05T22:57:03Z",
         "starred_at": "2025-10-10T07:34:36Z"
       },
       "summary": {
@@ -2707,14 +2717,14 @@
         "repo_id": 722835690,
         "owner": "btjawa",
         "description": "本项目已停止维护。",
-        "stars": 4964,
+        "stars": 4960,
         "language": "N/A",
         "url": "https://github.com/btjawa/BiliTools",
         "homepage": "",
         "topics": [],
         "created_at": "2023-11-24T04:16:37Z",
         "pushed_at": "2026-07-07T03:34:30Z",
-        "updated_at": "2026-12-03T09:44:26Z",
+        "updated_at": "2026-12-05T11:05:09Z",
         "starred_at": "2025-10-11T16:45:12Z"
       },
       "summary": {
@@ -2741,8 +2751,8 @@
         "repo_id": 104337773,
         "owner": "1c7",
         "description": "👩🏿‍💻👨🏾‍💻👩🏼‍💻👨🏽‍💻👩🏻‍💻中国独立开发者项目列表 -- 分享大家都在做什么",
-        "stars": 62491,
-        "language": "Python",
+        "stars": 62546,
+        "language": "N/A",
         "url": "https://github.com/1c7/chinese-independent-developer",
         "homepage": "",
         "topics": [
@@ -2751,8 +2761,8 @@
           "indie-developer"
         ],
         "created_at": "2017-09-21T11:08:23Z",
-        "pushed_at": "2026-12-03T13:33:21Z",
-        "updated_at": "2026-12-03T15:08:17Z",
+        "pushed_at": "2026-12-05T16:03:33Z",
+        "updated_at": "2026-12-06T00:00:31Z",
         "starred_at": "2025-10-07T16:09:15Z"
       },
       "summary": {
@@ -2779,14 +2789,14 @@
         "repo_id": 1017201879,
         "owner": "fish2018",
         "description": "PanSou是一款高性能的网盘资源搜索API服务，支持TG频道和插件搜索。系统设计以性能和可扩展性为核心，支持多频道多插件并发搜索、结果智能排序和网盘类型分类。docker集成前后端，一键启动，开箱即用。仅供学习研究，请勿以各种形式用于盈利目的。 https://t.me/s/webhtv",
-        "stars": 15462,
+        "stars": 15480,
         "language": "Go",
         "url": "https://github.com/fish2018/pansou",
         "homepage": "https://so.252035.xyz/",
         "topics": [],
         "created_at": "2025-07-10T07:17:46Z",
         "pushed_at": "2026-10-12T06:00:52Z",
-        "updated_at": "2026-12-03T18:33:23Z",
+        "updated_at": "2026-12-05T23:49:13Z",
         "starred_at": "2025-10-04T03:09:31Z"
       },
       "summary": {
@@ -2881,7 +2891,7 @@
         "repo_id": 1000524955,
         "owner": "OpenListTeam",
         "description": "A new AList Fork to Anti Trust Crisis",
-        "stars": 25990,
+        "stars": 26015,
         "language": "Go",
         "url": "https://github.com/OpenListTeam/OpenList",
         "homepage": "https://doc.oplist.org",
@@ -2892,8 +2902,8 @@
           "openlist"
         ],
         "created_at": "2025-06-11T23:35:02Z",
-        "pushed_at": "2026-12-01T13:18:58Z",
-        "updated_at": "2026-12-03T18:07:31Z",
+        "pushed_at": "2026-12-05T02:29:31Z",
+        "updated_at": "2026-12-05T20:18:36Z",
         "starred_at": "2025-06-15T15:01:32Z"
       },
       "summary": {
@@ -2920,7 +2930,7 @@
         "repo_id": 307260205,
         "owner": "yt-dlp",
         "description": "A feature-rich command-line audio/video downloader",
-        "stars": 212641,
+        "stars": 213181,
         "language": "Python",
         "url": "https://github.com/yt-dlp/yt-dlp",
         "homepage": "https://discord.gg/H5MNcFW63r",
@@ -2934,8 +2944,8 @@
           "yt-dlp"
         ],
         "created_at": "2020-10-26T04:22:55Z",
-        "pushed_at": "2026-12-03T17:53:42Z",
-        "updated_at": "2026-12-03T19:29:40Z",
+        "pushed_at": "2026-12-06T00:00:47Z",
+        "updated_at": "2026-12-05T23:46:33Z",
         "starred_at": "2025-03-14T06:17:16Z"
       },
       "summary": {
@@ -2962,14 +2972,14 @@
         "repo_id": 847607368,
         "owner": "thinkoaa",
         "description": "deadpool代理池工具，可从hunter、quake、fofa等网络空间测绘平台取高质量socks5代理，或本地导入socks5代理，轮询使用代理进行流量转发。",
-        "stars": 742,
+        "stars": 743,
         "language": "Go",
         "url": "https://github.com/thinkoaa/Deadpool",
         "homepage": "",
         "topics": [],
         "created_at": "2024-08-26T07:35:10Z",
         "pushed_at": "2026-05-06T01:53:44Z",
-        "updated_at": "2026-12-03T02:06:45Z",
+        "updated_at": "2026-12-04T07:25:24Z",
         "starred_at": "2025-02-22T20:57:15Z"
       },
       "summary": {
@@ -2996,14 +3006,14 @@
         "repo_id": 231865705,
         "owner": "TapXWorld",
         "description": "所有小初高、大学PDF教材。",
-        "stars": 85484,
+        "stars": 85558,
         "language": "N/A",
         "url": "https://github.com/TapXWorld/ChinaTextbook",
         "homepage": "",
         "topics": [],
         "created_at": "2020-01-05T04:11:06Z",
         "pushed_at": "2026-10-26T07:05:48Z",
-        "updated_at": "2026-12-03T18:34:54Z",
+        "updated_at": "2026-12-05T23:19:03Z",
         "starred_at": "2025-05-22T08:32:35Z"
       },
       "summary": {
@@ -3030,7 +3040,7 @@
         "repo_id": 870743771,
         "owner": "krau",
         "description": "Save Any Telegram File to Anywhere 📂 (Alist, Disk, Webdav, S3, Rclone...) . Support restrict saving content and files beyond telegram.",
-        "stars": 2620,
+        "stars": 2619,
         "language": "Go",
         "url": "https://github.com/krau/SaveAny-Bot",
         "homepage": "https://sabot.unv.app",
@@ -3043,7 +3053,7 @@
         ],
         "created_at": "2024-10-10T15:31:04Z",
         "pushed_at": "2026-12-01T14:41:06Z",
-        "updated_at": "2026-12-03T09:38:05Z",
+        "updated_at": "2026-12-05T09:55:03Z",
         "starred_at": "2025-05-04T14:36:34Z"
       },
       "summary": {
@@ -3072,7 +3082,7 @@
         "repo_id": 149898430,
         "owner": "TheSpeedX",
         "description": "Get PROXY List  that gets updated everyday",
-        "stars": 5912,
+        "stars": 5914,
         "language": "N/A",
         "url": "https://github.com/TheSpeedX/PROXY-List",
         "homepage": "",
@@ -3096,8 +3106,8 @@
           "vpn"
         ],
         "created_at": "2018-09-22T17:08:09Z",
-        "pushed_at": "2026-12-03T01:27:48Z",
-        "updated_at": "2026-12-03T18:39:09Z",
+        "pushed_at": "2026-12-05T23:43:58Z",
+        "updated_at": "2026-12-05T23:25:08Z",
         "starred_at": "2025-01-27T18:25:47Z"
       },
       "summary": {
@@ -3124,7 +3134,7 @@
         "repo_id": 64677873,
         "owner": "BCUninstaller",
         "description": "Remove large amounts of unwanted applications quickly.",
-        "stars": 22965,
+        "stars": 23024,
         "language": "C#",
         "url": "https://github.com/BCUninstaller/Bulk-Crap-Uninstaller",
         "homepage": "https://www.bcuninstaller.com/",
@@ -3151,7 +3161,7 @@
         ],
         "created_at": "2016-08-01T15:17:05Z",
         "pushed_at": "2026-09-07T23:26:21Z",
-        "updated_at": "2026-12-03T17:13:10Z",
+        "updated_at": "2026-12-06T00:02:44Z",
         "starred_at": "2025-02-11T14:37:04Z"
       },
       "summary": {
@@ -3202,7 +3212,7 @@
           "socks5-proxy"
         ],
         "created_at": "2018-08-26T15:53:02Z",
-        "pushed_at": "2026-12-03T18:31:50Z",
+        "pushed_at": "2026-12-05T21:31:45Z",
         "updated_at": "2026-11-25T15:52:51Z",
         "starred_at": "2025-01-27T18:16:54Z"
       },
@@ -3230,7 +3240,7 @@
         "repo_id": 613757215,
         "owner": "imsyy",
         "description": "🔥 今日热榜 API，一个聚合热门数据的 API 接口，支持 RSS 模式 及 Vercel 部署 | 前端页面：https://github.com/imsyy/DailyHot",
-        "stars": 4118,
+        "stars": 4120,
         "language": "TypeScript",
         "url": "https://github.com/imsyy/DailyHotApi",
         "homepage": "",
@@ -3243,7 +3253,7 @@
         ],
         "created_at": "2023-03-14T08:01:01Z",
         "pushed_at": "2026-12-01T06:21:12Z",
-        "updated_at": "2026-12-03T14:13:57Z",
+        "updated_at": "2026-12-05T02:05:44Z",
         "starred_at": "2025-02-02T20:17:16Z"
       },
       "summary": {
@@ -3270,7 +3280,7 @@
         "repo_id": 367595430,
         "owner": "lyswhut",
         "description": "一个基于 React native 开发的音乐软件",
-        "stars": 19827,
+        "stars": 19874,
         "language": "TypeScript",
         "url": "https://github.com/lyswhut/lx-music-mobile",
         "homepage": "https://lyswhut.github.io/lx-music-doc/",
@@ -3281,7 +3291,7 @@
         ],
         "created_at": "2021-05-15T09:53:57Z",
         "pushed_at": "2026-11-29T15:47:40Z",
-        "updated_at": "2026-12-03T18:57:33Z",
+        "updated_at": "2026-12-05T22:37:32Z",
         "starred_at": "2025-01-17T13:58:41Z"
       },
       "summary": {
@@ -3310,14 +3320,14 @@
         "repo_id": 878927137,
         "owner": "guoyue2010",
         "description": "lxmusic(洛雪音乐)全网最新最全音源",
-        "stars": 7345,
+        "stars": 7392,
         "language": "JavaScript",
         "url": "https://github.com/guoyue2010/lxmusic-",
         "homepage": "https://guoyue2010.com",
         "topics": [],
         "created_at": "2024-10-26T13:48:36Z",
-        "pushed_at": "2026-12-02T08:10:21Z",
-        "updated_at": "2026-12-03T18:53:13Z",
+        "pushed_at": "2026-12-05T06:57:40Z",
+        "updated_at": "2026-12-05T20:34:00Z",
         "starred_at": "2025-01-12T07:28:12Z"
       },
       "summary": {
@@ -3344,14 +3354,14 @@
         "repo_id": 482265185,
         "owner": "breezy-weather",
         "description": "A feature-rich weather app with good visualizations and more than 50 sources.",
-        "stars": 12216,
+        "stars": 12244,
         "language": "Kotlin",
         "url": "https://github.com/breezy-weather/breezy-weather",
         "homepage": "",
         "topics": [],
         "created_at": "2022-04-16T13:45:06Z",
-        "pushed_at": "2026-12-03T13:19:24Z",
-        "updated_at": "2026-12-03T18:50:15Z",
+        "pushed_at": "2026-12-05T15:38:22Z",
+        "updated_at": "2026-12-05T23:05:48Z",
         "starred_at": "2025-01-17T10:01:56Z"
       },
       "summary": {
@@ -3377,13 +3387,12 @@
         "name": "Douyin_TikTok_Download_API",
         "repo_id": 425387994,
         "owner": "Evil0ctal",
-        "description": "🚀 自托管的抖音、TikTok、B 站数据采集与无水印视频下载 API，支持 AI agent 通过 MCP 调用与离线语音转文字，Docker 一键部署。| Self-hosted TikTok, Douyin & Bilibili scraper and no-watermark video downloader — async REST API, MCP server for AI agents, CLI and web console, plus offline speech-to-text for downloaded videos. Self-healing identity pool, PostgreSQL archive, one docker compose up.",
-        "stars": 21705,
+        "description": "🚀 自托管的抖音、TikTok 数据采集与无水印视频下载 API，支持 AI agent 通过 MCP 调用与离线语音转文字，Docker 一键部署。| Self-hosted TikTok & Douyin scraper and no-watermark video downloader — async REST API, MCP server for AI agents, CLI and web console, plus offline speech-to-text for downloaded videos. Self-healing identity pool, PostgreSQL archive, one docker compose up.",
+        "stars": 21757,
         "language": "Python",
         "url": "https://github.com/Evil0ctal/Douyin_TikTok_Download_API",
         "homepage": "https://douyin.wtf",
         "topics": [
-          "bilibili",
           "crawler",
           "data-collection",
           "douyin",
@@ -3406,7 +3415,7 @@
         ],
         "created_at": "2021-11-07T01:35:09Z",
         "pushed_at": "2026-12-01T00:52:17Z",
-        "updated_at": "2026-12-03T18:23:14Z",
+        "updated_at": "2026-12-05T23:56:10Z",
         "starred_at": "2025-01-06T14:07:00Z"
       },
       "summary": {
@@ -3433,7 +3442,7 @@
         "repo_id": 1008697083,
         "owner": "xyfqzy",
         "description": "免费节点订阅：Clash、V2RayN、Shadowrocket｜Base64 与 YAML 每 2 小时更新",
-        "stars": 204,
+        "stars": 205,
         "language": "Python",
         "url": "https://github.com/xyfqzy/free-nodes",
         "homepage": "https://nodes.udptoos.com/",
@@ -3449,8 +3458,8 @@
           "vless"
         ],
         "created_at": "2025-06-26T00:43:58Z",
-        "pushed_at": "2026-12-03T18:12:06Z",
-        "updated_at": "2026-12-03T11:11:23Z",
+        "pushed_at": "2026-12-05T21:54:20Z",
+        "updated_at": "2026-12-05T14:56:32Z",
         "starred_at": "2025-10-17T13:31:46Z"
       },
       "summary": {
@@ -3479,7 +3488,7 @@
         "repo_id": 786202931,
         "owner": "cngege",
         "description": "GithubDesktop语言本地化(汉化)工具 【GitHub桌面客户端中文汉化】",
-        "stars": 1134,
+        "stars": 1138,
         "language": "C++",
         "url": "https://github.com/cngege/GitHubDesktop2Chinese",
         "homepage": "",
@@ -3491,7 +3500,7 @@
         ],
         "created_at": "2024-04-13T18:19:35Z",
         "pushed_at": "2026-12-01T09:10:09Z",
-        "updated_at": "2026-12-03T17:24:28Z",
+        "updated_at": "2026-12-05T10:22:56Z",
         "starred_at": "2025-01-07T16:53:45Z"
       },
       "summary": {
@@ -3518,14 +3527,14 @@
         "repo_id": 443679840,
         "owner": "VirtualHotBar",
         "description": "一个纯净、强大、优雅的WinPE",
-        "stars": 2372,
+        "stars": 2385,
         "language": "Batchfile",
         "url": "https://github.com/VirtualHotBar/HotPEToolBox",
         "homepage": "https://www.hotpe.top",
         "topics": [],
         "created_at": "2022-01-02T04:20:39Z",
         "pushed_at": "2026-06-24T13:08:25Z",
-        "updated_at": "2026-12-02T14:42:21Z",
+        "updated_at": "2026-12-05T13:55:53Z",
         "starred_at": "2024-11-18T00:24:18Z"
       },
       "summary": {
@@ -3552,14 +3561,14 @@
         "repo_id": 503592660,
         "owner": "cxasm",
         "description": "一个支持windows/linux/mac的文本编辑器，目标是做中国人自己的编辑器，来自中国。",
-        "stars": 10758,
+        "stars": 10768,
         "language": "C++",
         "url": "https://github.com/cxasm/notepad--",
         "homepage": "",
         "topics": [],
         "created_at": "2022-06-15T02:50:15Z",
         "pushed_at": "2026-12-02T02:07:00Z",
-        "updated_at": "2026-12-03T07:13:12Z",
+        "updated_at": "2026-12-05T12:59:38Z",
         "starred_at": "2025-01-06T03:44:07Z"
       },
       "summary": {
@@ -3586,7 +3595,7 @@
         "repo_id": 745612559,
         "owner": "bia-pain-bache",
         "description": "A GUI Panel providing Worker subscriptions for VLESS, Trojan and Warp configs alongside a private DoH server and chain proxies, offering full DNS, clean IP,  Fragment, Warp, Warp pro and routing settings for cross-platform clients using Amnezia, Wireguard, Sing-box, Clash/Mihomo and Xray cores.",
-        "stars": 13942,
+        "stars": 13940,
         "language": "TypeScript",
         "url": "https://github.com/bia-pain-bache/BPB-Worker-Panel",
         "homepage": "https://bia-pain-bache.github.io/BPB-Worker-Panel/",
@@ -3610,7 +3619,7 @@
         ],
         "created_at": "2024-01-19T17:58:28Z",
         "pushed_at": "2026-07-20T13:07:08Z",
-        "updated_at": "2026-12-03T18:11:45Z",
+        "updated_at": "2026-12-05T20:55:46Z",
         "starred_at": "2024-11-25T23:26:19Z"
       },
       "summary": {
@@ -3639,7 +3648,7 @@
         "repo_id": 434497397,
         "owner": "ZCShou",
         "description": "一个基于 Android 调试 API + 百度地图实现的虚拟定位工具，并且同时实现了一个可以自由移动的摇杆",
-        "stars": 12015,
+        "stars": 12028,
         "language": "Java",
         "url": "https://github.com/ZCShou/GoGoGo",
         "homepage": "https://itexp.blog.csdn.net/",
@@ -3657,7 +3666,7 @@
         ],
         "created_at": "2021-12-03T06:59:39Z",
         "pushed_at": "2026-11-30T13:30:06Z",
-        "updated_at": "2026-12-03T18:51:20Z",
+        "updated_at": "2026-12-05T15:44:56Z",
         "starred_at": "2024-10-31T06:32:24Z"
       },
       "summary": {
@@ -3684,14 +3693,14 @@
         "repo_id": 774343784,
         "owner": "VirtualHotBar",
         "description": "统一管理和挂载云存储设施/Unified management and mounting of cloud storage facilities",
-        "stars": 1458,
+        "stars": 1464,
         "language": "TypeScript",
         "url": "https://github.com/VirtualHotBar/NetMount",
         "homepage": "http://netmount.cn",
         "topics": [],
         "created_at": "2024-03-19T11:39:44Z",
         "pushed_at": "2026-12-01T20:35:53Z",
-        "updated_at": "2026-12-03T14:40:25Z",
+        "updated_at": "2026-12-05T23:51:01Z",
         "starred_at": "2024-11-03T16:24:49Z"
       },
       "summary": {
@@ -3718,7 +3727,7 @@
         "repo_id": 669386969,
         "owner": "yonggekkk",
         "description": "CF-workers/pages代理脚本：支持Vless-ws(tls)、Trojan-ws(tls)；Socks5/http本地代理脚本：可选ECH-TLS、普通TLS、无TLS三种代理模式",
-        "stars": 16873,
+        "stars": 16881,
         "language": "JavaScript",
         "url": "https://github.com/yonggekkk/Cloudflare-vless-trojan",
         "homepage": "https://ygkkk.blogspot.com/2023/07/cfworkers-vless.html",
@@ -3741,8 +3750,8 @@
           "ygkkk"
         ],
         "created_at": "2023-07-22T05:43:42Z",
-        "pushed_at": "2026-09-20T01:59:29Z",
-        "updated_at": "2026-12-03T16:27:21Z",
+        "pushed_at": "2026-12-04T05:40:55Z",
+        "updated_at": "2026-12-05T21:08:15Z",
         "starred_at": "2024-10-04T15:59:38Z"
       },
       "summary": {
@@ -3771,7 +3780,7 @@
         "repo_id": 1020672081,
         "owner": "Usagi-org",
         "description": "基于 Playwright 和AI实现的闲鱼多任务实时/定时监控与智能分析系统，配备了功能完善的后台管理UI。帮助用户从闲鱼海量商品中，找到心仪产品。",
-        "stars": 21522,
+        "stars": 21621,
         "language": "Python",
         "url": "https://github.com/Usagi-org/ai-goofish-monitor",
         "homepage": "",
@@ -3791,8 +3800,8 @@
           "xianyu-bot"
         ],
         "created_at": "2025-07-16T08:13:41Z",
-        "pushed_at": "2026-12-01T09:46:04Z",
-        "updated_at": "2026-12-03T18:30:39Z",
+        "pushed_at": "2026-12-05T14:44:15Z",
+        "updated_at": "2026-12-05T22:37:10Z",
         "starred_at": "2025-08-30T09:52:59Z"
       },
       "summary": {
@@ -3819,14 +3828,14 @@
         "repo_id": 828841939,
         "owner": "dr34m-cn",
         "description": "TaoSync 是一个支持内置存储引擎与 OpenList/AList v3+ 的自动化同步工具/TaoSync is an automated synchronization tool with a built-in storage engine and support for OpenList/AList v3+.",
-        "stars": 1579,
+        "stars": 1583,
         "language": "Python",
         "url": "https://github.com/dr34m-cn/taosync",
         "homepage": "",
         "topics": [],
         "created_at": "2024-07-15T08:33:38Z",
-        "pushed_at": "2026-12-03T14:58:38Z",
-        "updated_at": "2026-12-03T15:44:04Z",
+        "pushed_at": "2026-12-04T07:10:49Z",
+        "updated_at": "2026-12-05T20:13:31Z",
         "starred_at": "2024-09-30T07:13:47Z"
       },
       "summary": {
@@ -3855,7 +3864,7 @@
         "repo_id": 58028038,
         "owner": "521xueweihan",
         "description": ":octocat: 分享 GitHub 上有趣、入门级的开源项目。Share interesting, entry-level open source projects on GitHub.",
-        "stars": 192767,
+        "stars": 193196,
         "language": "Python",
         "url": "https://github.com/521xueweihan/HelloGitHub",
         "homepage": "https://hellogithub.com",
@@ -3867,7 +3876,7 @@
         ],
         "created_at": "2016-05-04T06:24:11Z",
         "pushed_at": "2026-11-27T12:50:49Z",
-        "updated_at": "2026-12-03T19:17:33Z",
+        "updated_at": "2026-12-05T23:58:38Z",
         "starred_at": "2024-12-27T02:14:26Z"
       },
       "summary": {
@@ -3894,7 +3903,7 @@
         "repo_id": 544425498,
         "owner": "peasoft",
         "description": "自动抓取合并互联网上的公开节点。",
-        "stars": 3648,
+        "stars": 3651,
         "language": "Python",
         "url": "https://github.com/peasoft/NoMoreWalls",
         "homepage": "https://ghproxy.net/https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.meta.yml",
@@ -3921,8 +3930,8 @@
           "vmess"
         ],
         "created_at": "2022-10-02T12:55:22Z",
-        "pushed_at": "2026-12-03T01:39:05Z",
-        "updated_at": "2026-12-03T17:03:50Z",
+        "pushed_at": "2026-12-05T23:51:10Z",
+        "updated_at": "2026-12-05T11:14:12Z",
         "starred_at": "2024-08-23T15:34:36Z"
       },
       "summary": {
@@ -4009,7 +4018,7 @@
         ],
         "created_at": "2024-06-15T15:54:52Z",
         "pushed_at": "2026-11-20T03:41:06Z",
-        "updated_at": "2026-12-03T00:09:56Z",
+        "updated_at": "2026-12-04T16:47:24Z",
         "starred_at": "2024-09-15T07:31:44Z"
       },
       "summary": {
@@ -4036,14 +4045,14 @@
         "repo_id": 450549139,
         "owner": "NextAlone",
         "description": "The third-party Telegram android app.",
-        "stars": 3670,
+        "stars": 3680,
         "language": "Java",
         "url": "https://github.com/NextAlone/Nagram",
         "homepage": "",
         "topics": [],
         "created_at": "2022-01-21T15:47:24Z",
-        "pushed_at": "2026-12-03T15:52:34Z",
-        "updated_at": "2026-12-03T18:56:28Z",
+        "pushed_at": "2026-12-05T15:03:25Z",
+        "updated_at": "2026-12-05T21:16:24Z",
         "starred_at": "2024-07-03T09:05:49Z"
       },
       "summary": {
@@ -4070,14 +4079,14 @@
         "repo_id": 684355571,
         "owner": "qist",
         "description": "OK影视、tvbox配置文件，如果喜欢，请Fork自用。使用前请仔细阅读仓库说明，一旦使用将被视为你已了解。",
-        "stars": 13552,
+        "stars": 13629,
         "language": "JavaScript",
         "url": "https://github.com/qist/tvbox",
         "homepage": "",
         "topics": [],
         "created_at": "2023-08-29T01:07:25Z",
-        "pushed_at": "2026-12-03T05:33:25Z",
-        "updated_at": "2026-12-03T19:02:14Z",
+        "pushed_at": "2026-12-05T05:25:29Z",
+        "updated_at": "2026-12-05T23:44:42Z",
         "starred_at": "2024-07-13T10:10:25Z"
       },
       "summary": {
@@ -4159,14 +4168,14 @@
         "repo_id": 783124783,
         "owner": "zhuima",
         "description": "⛅️ 精选的 Cloudflare 工具、开源项目、指南、博客和其他资源列表。/ ⛅️ A curated list of Cloudflare tools, open source projects, guides, blogs and other resources.",
-        "stars": 15662,
+        "stars": 15668,
         "language": "N/A",
         "url": "https://github.com/zhuima/awesome-cloudflare",
         "homepage": "https://cloudflare.chuhai.tools/",
         "topics": [],
         "created_at": "2024-04-07T02:19:38Z",
         "pushed_at": "2026-11-18T06:09:54Z",
-        "updated_at": "2026-12-03T15:15:42Z",
+        "updated_at": "2026-12-05T17:18:01Z",
         "starred_at": "2024-04-12T13:07:04Z"
       },
       "summary": {
@@ -4193,7 +4202,7 @@
         "repo_id": 649662864,
         "owner": "wanghongenpin",
         "description": "Open source free capture HTTP(S) traffic  software ProxyPin, supporting full platform systems",
-        "stars": 14557,
+        "stars": 14571,
         "language": "Dart",
         "url": "https://github.com/wanghongenpin/proxypin",
         "homepage": "",
@@ -4206,8 +4215,8 @@
           "zhuabao"
         ],
         "created_at": "2023-06-05T11:16:00Z",
-        "pushed_at": "2026-12-03T15:56:46Z",
-        "updated_at": "2026-12-03T18:56:46Z",
+        "pushed_at": "2026-12-04T15:16:36Z",
+        "updated_at": "2026-12-05T15:58:49Z",
         "starred_at": "2024-04-01T14:53:56Z"
       },
       "summary": {
@@ -4234,7 +4243,7 @@
         "repo_id": 501535202,
         "owner": "spiritLHLS",
         "description": "VPS 融合怪服务器测评脚本 —— 更推荐使用无环境依赖的 Go 版本：https://github.com/oneclickvirt/ecs VPS Fusion Monster Server Test Script — we now recommend the Go version (zero external dependencies): https://github.com/oneclickvirt/ecs",
-        "stars": 7364,
+        "stars": 7377,
         "language": "Shell",
         "url": "https://github.com/spiritLHLS/ecs",
         "homepage": "https://t.me/+UHVoo2U4VyA5NTQ1",
@@ -4262,7 +4271,7 @@
         ],
         "created_at": "2022-06-09T06:42:46Z",
         "pushed_at": "2026-11-29T12:02:19Z",
-        "updated_at": "2026-12-03T16:47:48Z",
+        "updated_at": "2026-12-05T15:57:44Z",
         "starred_at": "2024-04-07T13:50:09Z"
       },
       "summary": {
@@ -4304,7 +4313,7 @@
         ],
         "created_at": "2022-04-21T14:15:44Z",
         "pushed_at": "2026-10-24T04:01:37Z",
-        "updated_at": "2026-12-02T07:32:57Z",
+        "updated_at": "2026-12-05T04:13:38Z",
         "starred_at": "2024-02-16T04:17:51Z"
       },
       "summary": {
@@ -4333,14 +4342,14 @@
         "repo_id": 254327261,
         "owner": "sandboxie-plus",
         "description": "Sandboxie Plus & Classic",
-        "stars": 20207,
+        "stars": 20226,
         "language": "C++",
         "url": "https://github.com/sandboxie-plus/Sandboxie",
         "homepage": "https://Sandboxie-Plus.com",
         "topics": [],
         "created_at": "2020-04-09T09:26:37Z",
-        "pushed_at": "2026-12-03T12:36:13Z",
-        "updated_at": "2026-12-03T15:49:21Z",
+        "pushed_at": "2026-12-05T14:09:07Z",
+        "updated_at": "2026-12-05T22:27:22Z",
         "starred_at": "2024-04-10T08:25:24Z"
       },
       "summary": {
@@ -4369,7 +4378,7 @@
         "repo_id": 672450522,
         "owner": "Barabama",
         "description": "v2ray、clash免费节点爬虫，自动更新",
-        "stars": 3490,
+        "stars": 3505,
         "language": "Python",
         "url": "https://github.com/Barabama/FreeNodes",
         "homepage": "",
@@ -4383,8 +4392,8 @@
           "vmess"
         ],
         "created_at": "2023-07-30T06:01:09Z",
-        "pushed_at": "2026-12-03T03:22:55Z",
-        "updated_at": "2026-12-03T17:06:13Z",
+        "pushed_at": "2026-12-05T12:52:10Z",
+        "updated_at": "2026-12-05T22:35:13Z",
         "starred_at": "2024-03-15T13:58:24Z"
       },
       "summary": {
@@ -4417,7 +4426,7 @@
         "homepage": "",
         "topics": [],
         "created_at": "2023-07-10T15:56:35Z",
-        "pushed_at": "2026-12-03T12:32:58Z",
+        "pushed_at": "2026-12-05T18:46:34Z",
         "updated_at": "2026-11-28T04:14:52Z",
         "starred_at": "2024-02-15T12:32:59Z"
       },
@@ -4445,7 +4454,7 @@
         "repo_id": 493956560,
         "owner": "217heidai",
         "description": "去广告合并规则，每8个小时更新一次。",
-        "stars": 7919,
+        "stars": 7924,
         "language": "Python",
         "url": "https://github.com/217heidai/adblockfilters",
         "homepage": "",
@@ -4471,8 +4480,8 @@
           "xray"
         ],
         "created_at": "2022-05-19T06:58:44Z",
-        "pushed_at": "2026-12-03T17:58:54Z",
-        "updated_at": "2026-12-03T12:40:02Z",
+        "pushed_at": "2026-12-05T16:57:12Z",
+        "updated_at": "2026-12-05T15:10:08Z",
         "starred_at": "2024-02-09T17:27:48Z"
       },
       "summary": {
@@ -4523,7 +4532,7 @@
         ],
         "created_at": "2023-02-13T08:47:50Z",
         "pushed_at": "2026-11-23T02:20:50Z",
-        "updated_at": "2026-12-03T19:29:35Z",
+        "updated_at": "2026-12-05T09:40:57Z",
         "starred_at": "2023-11-25T08:29:35Z"
       },
       "summary": {
@@ -4550,7 +4559,7 @@
         "repo_id": 549007739,
         "owner": "JoeanAmier",
         "description": "抖音 / TikTok 平台作品下载/数据采集工具",
-        "stars": 17888,
+        "stars": 17927,
         "language": "JavaScript",
         "url": "https://github.com/JoeanAmier/TikTokDownloader",
         "homepage": "https://discord.com/invite/ZYtmgKud9Y",
@@ -4575,7 +4584,7 @@
         ],
         "created_at": "2022-10-10T14:27:36Z",
         "pushed_at": "2026-12-02T05:52:43Z",
-        "updated_at": "2026-12-03T18:02:29Z",
+        "updated_at": "2026-12-05T23:49:57Z",
         "starred_at": "2023-12-22T10:29:29Z"
       },
       "summary": {
@@ -4602,7 +4611,7 @@
         "repo_id": 334485392,
         "owner": "mediago-dev",
         "description": "Cross-platform video downloader — sniff and grab m3u8/HLS streams, Bilibili, YouTube and more. Desktop + Docker + 🦞.",
-        "stars": 9428,
+        "stars": 9430,
         "language": "TypeScript",
         "url": "https://github.com/mediago-dev/mediago",
         "homepage": "https://downloader.caorushizi.cn/guides.html?form=github",
@@ -4618,8 +4627,8 @@
           "youtube"
         ],
         "created_at": "2021-01-30T18:39:00Z",
-        "pushed_at": "2026-12-02T17:14:11Z",
-        "updated_at": "2026-12-03T13:17:07Z",
+        "pushed_at": "2026-12-05T04:03:05Z",
+        "updated_at": "2026-12-05T16:12:50Z",
         "starred_at": "2023-05-06T02:57:22Z"
       },
       "summary": {
@@ -4646,7 +4655,7 @@
         "repo_id": 283211901,
         "owner": "yuliskov",
         "description": "Browse media content with your own rules on Android TV",
-        "stars": 36891,
+        "stars": 36954,
         "language": "Java",
         "url": "https://github.com/yuliskov/SmartTube",
         "homepage": "https://smarttubeapp.github.io",
@@ -4660,8 +4669,8 @@
           "rxjava-android"
         ],
         "created_at": "2020-07-28T12:53:52Z",
-        "pushed_at": "2026-12-01T23:40:58Z",
-        "updated_at": "2026-12-03T18:05:16Z",
+        "pushed_at": "2026-12-05T10:51:41Z",
+        "updated_at": "2026-12-05T23:56:30Z",
         "starred_at": "2023-02-27T15:46:43Z"
       },
       "summary": {
@@ -4688,14 +4697,14 @@
         "repo_id": 324473895,
         "owner": "leiurayer",
         "description": "",
-        "stars": 24314,
+        "stars": 24309,
         "language": "N/A",
         "url": "https://github.com/leiurayer/downkyi",
         "homepage": "",
         "topics": [],
         "created_at": "2020-12-26T03:27:42Z",
         "pushed_at": "2026-07-06T02:20:42Z",
-        "updated_at": "2026-12-03T14:48:06Z",
+        "updated_at": "2026-12-05T20:22:21Z",
         "starred_at": "2023-02-21T14:01:31Z"
       },
       "summary": {
@@ -4722,7 +4731,7 @@
         "repo_id": 116561419,
         "owner": "biliup",
         "description": "自动直播录制、投稿、twitch、ytb频道搬运工具。命令行投稿(B站)和视频下载工具，提供多种登录方式，支持多p。边录边传0落盘",
-        "stars": 5690,
+        "stars": 5696,
         "language": "Rust",
         "url": "https://github.com/biliup/biliup",
         "homepage": "https://biliup.github.io/biliup/",
@@ -4735,8 +4744,8 @@
           "youtube"
         ],
         "created_at": "2018-01-07T11:55:49Z",
-        "pushed_at": "2026-12-03T16:42:54Z",
-        "updated_at": "2026-12-03T14:07:25Z",
+        "pushed_at": "2026-12-04T03:56:26Z",
+        "updated_at": "2026-12-05T21:46:10Z",
         "starred_at": "2023-04-21T09:36:21Z"
       },
       "summary": {
@@ -4806,7 +4815,7 @@
         "repo_id": 44733816,
         "owner": "privacy-protection-tools",
         "description": "致力于成为中文区命中率最高的广告过滤列表，实现精确的广告屏蔽和隐私保护。anti-AD 现已支持 AdGuardHome，dnsmasq，Surge，Pi-Hole，Clash, mihomo，smartdns，sing-box 等网络组件。完全兼容常见的广告过滤工具所支持的各种广告过滤列表格式",
-        "stars": 11019,
+        "stars": 11017,
         "language": "N/A",
         "url": "https://github.com/privacy-protection-tools/anti-AD",
         "homepage": "https://anti-ad.net",
@@ -4821,8 +4830,8 @@
           "surge"
         ],
         "created_at": "2015-10-22T08:59:28Z",
-        "pushed_at": "2026-12-02T15:12:11Z",
-        "updated_at": "2026-12-03T16:14:13Z",
+        "pushed_at": "2026-12-05T01:08:27Z",
+        "updated_at": "2026-12-05T18:05:33Z",
         "starred_at": "2023-03-15T09:45:16Z"
       },
       "summary": {
@@ -4849,7 +4858,7 @@
         "repo_id": 333483116,
         "owner": "dgtlmoon",
         "description": "Best and simplest tool for website change detection, web page monitoring, and website change alerts. Perfect for tracking content changes, price drops, restock alerts, and website defacement monitoring— MCP included! all for free or enjoy our SaaS plan!",
-        "stars": 36211,
+        "stars": 36240,
         "language": "Python",
         "url": "https://github.com/dgtlmoon/changedetection.io",
         "homepage": "https://changedetection.io",
@@ -4876,8 +4885,8 @@
           "website-watcher"
         ],
         "created_at": "2021-01-27T16:03:30Z",
-        "pushed_at": "2026-12-03T19:20:29Z",
-        "updated_at": "2026-12-03T17:04:34Z",
+        "pushed_at": "2026-12-04T13:36:12Z",
+        "updated_at": "2026-12-05T22:46:46Z",
         "starred_at": "2022-11-13T08:48:29Z"
       },
       "summary": {
@@ -4904,14 +4913,14 @@
         "repo_id": 458192645,
         "owner": "hongyonghan",
         "description": "Docker版本的E5调用API续订服务：Microsoft 365 E5 Renew X",
-        "stars": 1378,
+        "stars": 1377,
         "language": "Dockerfile",
         "url": "https://github.com/hongyonghan/Docker_Microsoft365_E5_Renew_X",
         "homepage": "",
         "topics": [],
         "created_at": "2022-02-11T13:14:04Z",
         "pushed_at": "2024-03-07T11:50:12Z",
-        "updated_at": "2026-11-28T23:33:44Z",
+        "updated_at": "2026-12-04T06:20:14Z",
         "starred_at": "2022-03-18T09:29:11Z"
       },
       "summary": {
@@ -4966,8 +4975,8 @@
           "webdav-client"
         ],
         "created_at": "2022-03-07T15:47:16Z",
-        "pushed_at": "2026-10-26T04:32:21Z",
-        "updated_at": "2026-12-03T09:34:58Z",
+        "pushed_at": "2026-12-05T10:16:34Z",
+        "updated_at": "2026-12-04T21:31:40Z",
         "starred_at": "2022-04-08T13:54:30Z"
       },
       "summary": {
@@ -5031,7 +5040,7 @@
         "repo_id": 212619489,
         "owner": "XIU2",
         "description": "🎈 Updated daily! A list of popular BitTorrent Trackers! / 每天更新！全网热门 BT Tracker 列表！",
-        "stars": 32494,
+        "stars": 32502,
         "language": "N/A",
         "url": "https://github.com/XIU2/TrackersListCollection",
         "homepage": "https://trackerslist.com",
@@ -5049,8 +5058,8 @@
           "utorrent"
         ],
         "created_at": "2019-10-03T15:55:07Z",
-        "pushed_at": "2026-12-03T00:15:09Z",
-        "updated_at": "2026-12-03T16:41:57Z",
+        "pushed_at": "2026-12-05T00:10:57Z",
+        "updated_at": "2026-12-05T17:23:46Z",
         "starred_at": "2022-04-10T05:36:00Z"
       },
       "summary": {
@@ -5077,14 +5086,14 @@
         "repo_id": 304230333,
         "owner": "BluePointLilac",
         "description": "🖱️ 纯粹的Windows右键菜单管理程序",
-        "stars": 20535,
+        "stars": 20542,
         "language": "C#",
         "url": "https://github.com/BluePointLilac/ContextMenuManager",
         "homepage": "https://bluepointlilac.github.io/ContextMenuManager",
         "topics": [],
         "created_at": "2020-10-15T06:27:04Z",
         "pushed_at": "2024-08-17T03:11:10Z",
-        "updated_at": "2026-12-03T14:51:53Z",
+        "updated_at": "2026-12-05T20:11:48Z",
         "starred_at": "2020-11-08T10:02:10Z"
       },
       "summary": {
@@ -5111,7 +5120,7 @@
         "repo_id": 13428264,
         "owner": "ShareX",
         "description": "ShareX is a free and open-source application that enables users to capture or record any area of their screen with a single keystroke. It also supports uploading images, text, and various file types to a wide range of destinations.",
-        "stars": 41643,
+        "stars": 41739,
         "language": "C#",
         "url": "https://github.com/ShareX/ShareX",
         "homepage": "https://getsharex.com",
@@ -5139,7 +5148,7 @@
         ],
         "created_at": "2013-10-08T23:32:10Z",
         "pushed_at": "2026-12-01T12:54:22Z",
-        "updated_at": "2026-12-03T19:12:49Z",
+        "updated_at": "2026-12-05T22:28:50Z",
         "starred_at": "2020-02-26T04:54:09Z"
       },
       "summary": {
@@ -5204,7 +5213,7 @@
         "repo_id": 199570071,
         "owner": "2dust",
         "description": "A GUI client for Windows, Linux and macOS, support Xray and sing-box and others",
-        "stars": 122050,
+        "stars": 122210,
         "language": "C#",
         "url": "https://github.com/2dust/v2rayN",
         "homepage": "https://v2rayn.2dust.link",
@@ -5222,8 +5231,8 @@
           "xtls"
         ],
         "created_at": "2019-07-30T03:47:24Z",
-        "pushed_at": "2026-12-03T18:45:55Z",
-        "updated_at": "2026-12-03T18:53:03Z",
+        "pushed_at": "2026-12-04T18:46:07Z",
+        "updated_at": "2026-12-06T00:00:32Z",
         "starred_at": "2019-12-29T09:59:51Z"
       },
       "summary": {
@@ -5250,14 +5259,14 @@
         "repo_id": 169529567,
         "owner": "zhaoolee",
         "description": "🌈谷粒-Chrome插件英雄榜, 为优秀的Chrome插件写一本中文说明书, 让Chrome插件英雄们造福人类~  ChromePluginHeroes, Write a Chinese manual for the excellent Chrome plugin, let the Chrome plugin heroes benefit the human~ 公众号「0加1」同步更新",
-        "stars": 25983,
+        "stars": 25973,
         "language": "JavaScript",
         "url": "https://github.com/zhaoolee/ChromeAppHeroes",
         "homepage": "https://zhaoolee.com/ChromeAppHeroes/",
         "topics": [],
         "created_at": "2019-02-07T06:35:24Z",
         "pushed_at": "2026-10-06T03:55:27Z",
-        "updated_at": "2026-12-03T12:00:17Z",
+        "updated_at": "2026-12-05T21:03:01Z",
         "starred_at": "2019-12-30T07:58:04Z"
       },
       "summary": {
@@ -5284,7 +5293,7 @@
         "repo_id": 192147515,
         "owner": "fangzesheng",
         "description": "收集免费的接口服务,做一个api的搬运工",
-        "stars": 16312,
+        "stars": 16315,
         "language": "N/A",
         "url": "https://github.com/fangzesheng/free-api",
         "homepage": "",
@@ -5294,7 +5303,7 @@
         ],
         "created_at": "2019-06-16T03:50:48Z",
         "pushed_at": "2026-11-28T11:42:49Z",
-        "updated_at": "2026-12-03T18:46:50Z",
+        "updated_at": "2026-12-05T18:21:17Z",
         "starred_at": "2022-11-04T06:13:00Z"
       },
       "summary": {
@@ -5321,14 +5330,14 @@
         "repo_id": 1273646780,
         "owner": "togg53192-cmd",
         "description": "LIST OF ALL MY JAILBREAKS",
-        "stars": 24818,
+        "stars": 25450,
         "language": "N/A",
         "url": "https://github.com/togg53192-cmd/jailbreaks",
         "homepage": "",
         "topics": [],
         "created_at": "2026-06-18T18:21:25Z",
-        "pushed_at": "2026-12-03T09:22:34Z",
-        "updated_at": "2026-12-03T19:29:01Z",
+        "pushed_at": "2026-12-04T09:32:02Z",
+        "updated_at": "2026-12-06T00:03:14Z",
         "starred_at": "2026-10-26T14:21:24Z"
       },
       "summary": {
@@ -5447,7 +5456,7 @@
         "repo_id": 1431065734,
         "owner": "OOIUa",
         "description": "红果短剧安卓/TV端，支持红果账号登录、播放历史、收藏、倍速、自动连播、弹幕等，绿色纯净版，去除无用模块，Kotlin原生安装包",
-        "stars": 236,
+        "stars": 269,
         "language": "Kotlin",
         "url": "https://github.com/OOIUa/hongguo-android",
         "homepage": "",
@@ -5461,7 +5470,7 @@
         ],
         "created_at": "2026-10-23T13:12:31Z",
         "pushed_at": "2026-12-03T11:31:08Z",
-        "updated_at": "2026-12-03T18:42:00Z",
+        "updated_at": "2026-12-05T23:52:20Z",
         "starred_at": "2026-11-03T16:32:14Z"
       },
       "summary": {
@@ -5532,7 +5541,7 @@
         "repo_id": 1444372497,
         "owner": "Minireel",
         "description": "Plug-in media player",
-        "stars": 12869,
+        "stars": 13309,
         "language": "Rust",
         "url": "https://github.com/Minireel/HGhub",
         "homepage": "https://minireel.github.io/HGhub/",
@@ -5545,8 +5554,8 @@
           "windows"
         ],
         "created_at": "2026-11-03T14:04:27Z",
-        "pushed_at": "2026-11-28T03:29:30Z",
-        "updated_at": "2026-12-03T18:14:19Z",
+        "pushed_at": "2026-12-04T14:27:56Z",
+        "updated_at": "2026-12-05T23:55:43Z",
         "starred_at": "2026-11-06T13:47:58Z"
       },
       "summary": {
@@ -5573,14 +5582,14 @@
         "repo_id": 1376787191,
         "owner": "z7786",
         "description": "文析助手，一个跨平台的聚合网盘解析与管理软件，目前支持17家主流网盘解析。已支持安卓，iOS，Windows，macOS端",
-        "stars": 2553,
+        "stars": 2643,
         "language": "Dart",
         "url": "https://github.com/z7786/wenxi",
         "homepage": "",
         "topics": [],
         "created_at": "2026-09-19T05:55:03Z",
-        "pushed_at": "2026-12-03T06:39:53Z",
-        "updated_at": "2026-12-03T19:01:12Z",
+        "pushed_at": "2026-12-05T09:08:01Z",
+        "updated_at": "2026-12-05T23:41:19Z",
         "starred_at": "2026-11-06T09:57:22Z"
       },
       "summary": {
@@ -5607,7 +5616,7 @@
         "repo_id": 1431851693,
         "owner": "rddmwmddr",
         "description": "关掉国产安卓手机系统里的广告、热搜、资讯推荐和营销推送。不 root，可还原，支持 AI 智能体一键执行。",
-        "stars": 9303,
+        "stars": 9400,
         "language": "Python",
         "url": "https://github.com/rddmwmddr/android-ad-cleaner",
         "homepage": "",
@@ -5623,7 +5632,7 @@
         ],
         "created_at": "2026-10-24T05:35:47Z",
         "pushed_at": "2026-12-01T08:42:04Z",
-        "updated_at": "2026-12-03T18:30:11Z",
+        "updated_at": "2026-12-05T20:17:24Z",
         "starred_at": "2026-11-06T04:56:04Z"
       },
       "summary": {
@@ -5729,7 +5738,7 @@
         "repo_id": 1428034492,
         "owner": "xmwengxing",
         "description": "Cloudflare Workers 代理微内核 · 真连接优选面板 · 一键部署（VLESS/Trojan/XHTTP + 优选订阅 + 本地真连接优选器 + 中文部署向导）",
-        "stars": 2322,
+        "stars": 2472,
         "language": "TypeScript",
         "url": "https://github.com/xmwengxing/CFPilot",
         "homepage": "",
@@ -5745,8 +5754,8 @@
           "xhttp"
         ],
         "created_at": "2026-10-21T07:31:49Z",
-        "pushed_at": "2026-12-03T01:17:42Z",
-        "updated_at": "2026-12-03T18:56:56Z",
+        "pushed_at": "2026-12-05T14:36:09Z",
+        "updated_at": "2026-12-05T23:51:01Z",
         "starred_at": "2026-11-17T16:23:53Z"
       },
       "summary": {
@@ -5775,7 +5784,7 @@
         "repo_id": 1412981259,
         "owner": "HRuiCcc",
         "description": "把 OpenCode 的免费模型摆渡给 WorkBuddy —— 隔离运行时、并发检测、判定缓存、一键导入、本机 OpenAI 兼容转发口",
-        "stars": 778,
+        "stars": 782,
         "language": "JavaScript",
         "url": "https://github.com/HRuiCcc/RuiC-oc-ferry",
         "homepage": "",
@@ -5792,7 +5801,7 @@
         ],
         "created_at": "2026-10-10T08:59:18Z",
         "pushed_at": "2026-11-01T09:05:42Z",
-        "updated_at": "2026-12-03T17:56:18Z",
+        "updated_at": "2026-12-05T19:47:52Z",
         "starred_at": "2026-11-21T07:41:58Z"
       },
       "summary": {
@@ -5819,14 +5828,14 @@
         "repo_id": 1464125388,
         "owner": "cyb3rl00m",
         "description": "An opensource tool for Android devices to debloat and optimize them. Enhancing speed and privacy.",
-        "stars": 449,
+        "stars": 450,
         "language": "Kotlin",
         "url": "https://github.com/cyb3rl00m/prune-debloater",
         "homepage": "",
         "topics": [],
         "created_at": "2026-11-19T12:37:08Z",
         "pushed_at": "2026-11-30T15:34:19Z",
-        "updated_at": "2026-12-03T19:27:07Z",
+        "updated_at": "2026-12-04T23:09:37Z",
         "starred_at": "2026-11-22T11:53:45Z"
       },
       "summary": {
@@ -5853,14 +5862,14 @@
         "repo_id": 1358307040,
         "owner": "PAICNI",
         "description": "CFNext —— 部署在 Cloudflare Workers / Pages 的多功能代理订阅管理面板",
-        "stars": 3191,
+        "stars": 3208,
         "language": "N/A",
         "url": "https://github.com/PAICNI/CFNext",
         "homepage": "",
         "topics": [],
         "created_at": "2026-09-05T15:10:52Z",
         "pushed_at": "2026-11-29T17:38:16Z",
-        "updated_at": "2026-12-03T18:05:37Z",
+        "updated_at": "2026-12-05T13:15:37Z",
         "starred_at": "2026-11-24T15:55:36Z"
       },
       "summary": {
@@ -5887,14 +5896,14 @@
         "repo_id": 1434364021,
         "owner": "Pilipala9919",
         "description": "由 Pilipala 开发的多端自适应播放器（支持 Android 电视/手机/平板、Apple TV、HarmonyOS NEXT、iOS/iPadOS、Windows、macOS）。仅提供工具，不含影视资源；内容和配置由用户自行合法获取。",
-        "stars": 1629,
+        "stars": 1723,
         "language": "Java",
         "url": "https://github.com/Pilipala9919/MarcoMovie",
         "homepage": "",
         "topics": [],
         "created_at": "2026-10-26T12:40:21Z",
-        "pushed_at": "2026-12-03T15:12:25Z",
-        "updated_at": "2026-12-03T19:07:22Z",
+        "pushed_at": "2026-12-05T18:56:29Z",
+        "updated_at": "2026-12-05T23:59:30Z",
         "starred_at": "2026-11-27T14:07:54Z"
       },
       "summary": {
@@ -5967,7 +5976,7 @@
         "repo_id": 678716433,
         "owner": "concord-net",
         "description": "A multi-platform proxy client based on ClashMeta,simple and easy to use, open-source and ad-free.",
-        "stars": 67232,
+        "stars": 67610,
         "language": "Dart",
         "url": "https://github.com/concord-net/FlClash",
         "homepage": "https://concord-net.github.io/FlClash/",
@@ -5984,7 +5993,7 @@
         ],
         "created_at": "2023-08-15T07:47:22Z",
         "pushed_at": "2026-11-26T07:58:26Z",
-        "updated_at": "2026-12-03T18:27:45Z",
+        "updated_at": "2026-12-06T00:00:34Z",
         "starred_at": "2026-11-03T14:14:36Z"
       },
       "summary": {
@@ -6011,14 +6020,14 @@
         "repo_id": 1479234983,
         "owner": "paipiange",
         "description": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
-        "stars": 1074,
+        "stars": 1256,
         "language": "HTML",
         "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
         "homepage": "https://paipiange.github.io/uncensored-nsfw-ai-zh/",
         "topics": [],
         "created_at": "2026-12-01T11:45:03Z",
         "pushed_at": "2026-12-02T23:35:02Z",
-        "updated_at": "2026-12-03T19:01:01Z",
+        "updated_at": "2026-12-05T23:33:13Z",
         "starred_at": "2026-12-03T05:18:59Z"
       },
       "summary": {
@@ -6037,6 +6046,74 @@
       },
       "pushed_at": "2026-12-02T23:35:02Z",
       "updated_at": "2026-12-03"
+    },
+    "huladabang/luci-theme-maofan": {
+      "metadata": {
+        "full_name": "huladabang/luci-theme-maofan",
+        "name": "luci-theme-maofan",
+        "repo_id": 1480781204,
+        "owner": "huladabang",
+        "description": "MaoFan（猫点饭）OpenWrt / ImmortalWrt 24.10+ 现代极简主题与家庭网络仪表盘",
+        "stars": 414,
+        "language": "JavaScript",
+        "url": "https://github.com/huladabang/luci-theme-maofan",
+        "homepage": "https://mao.fan",
+        "topics": [],
+        "created_at": "2026-12-02T13:34:33Z",
+        "pushed_at": "2026-12-04T10:15:37Z",
+        "updated_at": "2026-12-05T23:56:41Z",
+        "starred_at": "2026-12-05T06:28:33Z"
+      },
+      "summary": {
+        "zh": "MaoFan（猫点饭）是专为OpenWrt/ImmortalWrt等路由器固件设计的现代极简Web管理主题与家庭网络仪表盘。它通过克制清晰的界面设计、实时网络数据可视化（如双Socket STUN探测、连接明细弹窗）和低闪存写入优化，无需修改原有配置即可显著提升路由器管理体验，支持全端自适应和一键安装升级。",
+        "en": "MaoFan (Cat Rice) is a modern minimalist web management theme and home network dashboard designed for OpenWrt/ImmortalWrt router firmware. It enhances the router management experience without altering existing configurations through a clean interface, real-time data visualization (e.g., dual-socket STUN detection, connection detail modal), low flash write optimization, and full responsive design. Supports one-click installation and upgrade.",
+        "tags_zh": [
+          "数据可视化",
+          "跨平台",
+          "运维自动化"
+        ],
+        "tags_en": [
+          "Cross-Platform",
+          "Operations Automation",
+          "数据可视化"
+        ]
+      },
+      "pushed_at": "2026-12-04T10:15:37Z",
+      "updated_at": "2026-12-06"
+    },
+    "ZhhHugoChang/PushTV": {
+      "metadata": {
+        "full_name": "ZhhHugoChang/PushTV",
+        "name": "PushTV",
+        "repo_id": 1345929022,
+        "owner": "ZhhHugoChang",
+        "description": "PushTV 是一款全 AI 构建、专为 Android TV 打造的极速大屏工具箱",
+        "stars": 137,
+        "language": "Kotlin",
+        "url": "https://github.com/ZhhHugoChang/PushTV",
+        "homepage": "",
+        "topics": [],
+        "created_at": "2026-08-25T09:27:57Z",
+        "pushed_at": "2026-11-27T09:19:46Z",
+        "updated_at": "2026-12-05T11:45:31Z",
+        "starred_at": "2026-12-05T04:18:17Z"
+      },
+      "summary": {
+        "zh": "PushTV是一款专为Android TV设计的极速大屏工具箱，集成局域网无线传包、WebDAV云端备份及GitHub自动更新管理。采用Jetpack Compose与Ktor技术，彻底解决电视端应用安装繁琐、跨设备管理复杂等痛点，实现高效智能的大屏应用自动化管理。",
+        "en": "PushTV is an AI-built, high-performance toolbox tailored for Android TV, offering seamless LAN wireless APK transfer, WebDAV cloud backup, and automated GitHub version tracking. Leveraging Jetpack Compose and Ktor, it simplifies app installation and cross-device management on large screens, providing a hassle-free, automated smart TV management experience.",
+        "tags_zh": [
+          "Jetpack Compose",
+          "大屏应用",
+          "自动化工具"
+        ],
+        "tags_en": [
+          "Android TV",
+          "Automation Tool",
+          "Jetpack Compose"
+        ]
+      },
+      "pushed_at": "2026-11-27T09:19:46Z",
+      "updated_at": "2026-12-06"
     }
   }
 }
